@@ -1,0 +1,75 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+  background: #f4f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.card {
+  width: min(560px, 100%);
+  padding: 48px;
+  text-align: center;
+  background: white;
+  border: 1px solid #dde4ef;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgb(38 55 77 / 12%);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #5570ff;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 8vw, 3.5rem);
+  line-height: 1;
+}
+
+.description {
+  margin: 20px 0 28px;
+  color: #667085;
+  font-size: 1.1rem;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 14px 24px;
+  color: white;
+  background: #5570ff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgb(85 112 255 / 30%);
+}
+
+button:hover {
+  background: #405cf1;
+}
+
+button:focus-visible {
+  outline: 3px solid #b9c4ff;
+  outline-offset: 3px;
+}
+
+.message {
+  min-height: 24px;
+  margin: 20px 0 0;
+  color: #344054;
+  font-weight: 600;
+}
