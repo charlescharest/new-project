@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102c27">
+<title>Pour Océane ❤️</title>
+<style>
+:root{--green:#12352f;--deep:#091f1b;--cream:#fff5e8;--gold:#e8c98e;--pink:#f3b8c5}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 0%,#28564a 0%,var(--green) 45%,var(--deep) 100%);overflow-x:hidden}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.flake{position:absolute;top:-12px;color:#fff;opacity:.7;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+main{position:relative;z-index:1;min-height:100svh;display:grid;place-items:center;padding:26px 16px}
+.card{width:min(100%,520px);padding:30px 23px 28px;text-align:center;border:1px solid #e8c98e88;border-radius:26px;background:linear-gradient(150deg,#ffffff13,#ffffff08);box-shadow:0 24px 80px #0006;backdrop-filter:blur(7px)}
+.kicker{font:600 11px/1.4 Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(38px,10vw,58px);line-height:1.02;margin:14px 0 8px;font-weight:normal}
+.name{color:var(--pink);font-style:italic}
+.ornament{color:var(--gold);font-size:24px;letter-spacing:12px;margin:18px 0}
+.intro{font-size:17px;line-height:1.65;color:#f9eadb;max-width:390px;margin:0 auto 23px}
+button{border:0;border-radius:999px;padding:14px 22px;font:700 14px Arial,sans-serif;cursor:pointer;transition:transform .2s,filter .2s}
+button:active{transform:scale(.97)}
+.primary{background:var(--gold);color:#20372f;box-shadow:0 7px 22px #0003}
+.secondary{background:#ffffff16;border:1px solid #ffffff50;color:var(--cream);margin-top:12px}
+#letter{display:none;text-align:left;margin:24px 0 0;padding:22px 18px;border-radius:18px;background:#fff8ee;color:#304139;line-height:1.75;font-size:17px;animation:open .65s ease both}
+#letter.show{display:block}
+@keyframes open{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
+.signature{text-align:right;color:#9a5966;font-style:italic;font-size:20px;margin-top:18px}
+#surprise{display:none;margin-top:18px;color:var(--gold);font-size:16px;line-height:1.6}
+#surprise.show{display:block}
+footer{margin-top:24px;color:#d8d0c4aa;font:11px Arial,sans-serif;letter-spacing:.12em}
+.heart{color:var(--pink)}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<main>
+<section class="card" aria-label="Carte de Noël pour Océane">
+  <div class="kicker">Une petite attention pour toi</div>
+  <h1>Joyeux Noël<br><span class="name">Océane</span></h1>
+  <div class="ornament">✧ ❄ ✧</div>
+  <p class="intro">Il y a des cadeaux qu'on emballe… et des moments qu'on garde précieusement dans son cœur. Celui-ci est pour toi. <span class="heart">♥</span></p>
+  <button class="primary" id="openBtn" onclick="openLetter()">Ouvre ta surprise ❤️</button>
+  <article id="letter">
+    Mon amour,
+    <br><br>
+    Je voulais prendre un moment pour te dire à quel point je t'aime et à quel point je suis heureux de t'avoir dans ma vie.
+    <br><br>
+    J'adore tous les moments qu'on partage, autant nos journées à la pêche que nos soirées tranquilles à relaxer ensemble. Ce sont ces petits et grands moments avec toi qui rendent tout ça spécial.
+    <br><br>
+    J'ai tellement hâte de vivre les prochaines années avec toi, de découvrir de nouveaux endroits, de vivre encore plein d'aventures et de créer d'autres souvenirs à deux.
+    <br><br>
+    Merci d'être toi. Je te souhaite un merveilleux Noël, ma belle.
+    <div class="signature">Je t'aime fort. ❤️</div>
+  </article>
+  <button class="secondary" id="surpriseBtn" onclick="showSurprise()" style="display:none">Encore une petite chose… ✨</button>
+  <div id="surprise">Mon plus beau cadeau, c'est de pouvoir continuer à construire plein de beaux souvenirs avec toi. ❤️</div>
+  <footer>FAIT AVEC AMOUR · NOËL 2026</footer>
+</section>
+</main>
+<script>
+const snow=document.getElementById('snow');
+for(let i=0;i<34;i++){const f=document.createElement('span');f.className='flake';f.textContent=Math.random()>.5?'❄':'·';f.style.left=Math.random()*100+'%';f.style.fontSize=(9+Math.random()*13)+'px';f.style.animationDuration=(7+Math.random()*11)+'s';f.style.animationDelay=(-Math.random()*15)+'s';snow.appendChild(f)}
+function openLetter(){document.getElementById('letter').classList.add('show');document.getElementById('openBtn').style.display='none';document.getElementById('surpriseBtn').style.display='inline-block'}
+function showSurprise(){document.getElementById('surprise').classList.add('show');document.getElementById('surpriseBtn').textContent='❤️'}
+</script>
+</body>
+</html>
